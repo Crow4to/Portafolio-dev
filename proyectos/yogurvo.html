@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yogurvo (v1 → v2) — Caso de Estudio | Beck · Crow4to</title>
+  <meta name="description"
+    content="Caso de estudio de Yogurvo: evolución real desde control en papel y v1 monolítica hacia una aplicación modular en producción con React 19, TypeScript y Supabase PostgreSQL." />
+  <meta name="theme-color" content="#0B0F0D" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+  <link rel="canonical" href="https://portafolio-dev-murex.vercel.app/proyectos/yogurvo.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Beck · Crow4to" />
+  <meta property="og:url" content="https://portafolio-dev-murex.vercel.app/proyectos/yogurvo.html" />
+  <meta property="og:title" content="Yogurvo (v1 → v2) — Caso de Estudio | Beck · Crow4to" />
+  <meta property="og:description"
+    content="De control en lápiz y papel a un sistema web modular en producción: ventas, abonos FIFO, inventario, cierres y tasa BCV." />
+  <meta property="og:image" content="https://portafolio-dev-murex.vercel.app/assets/img/og-card.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Beck — Caso de estudio Yogurvo (v1 a v2) | Crow4to" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yogurvo (v1 → v2) — Caso de Estudio | Beck · Crow4to" />
+  <meta name="twitter:description"
+    content="Evolución real de Yogurvo desde v1 monolítica hasta v2 modular en producción con PostgreSQL, RLS y RPCs auditadas." />
+  <meta name="twitter:image" content="https://portafolio-dev-murex.vercel.app/assets/img/og-card.png" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">Beck</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="eyebrow">Caso de estudio · Sistema real en producción</p>
+        <h1>Yogurvo (v1 → v2)</h1>
+        <p class="hero-copy">
+          Yogurvo nació para reemplazar el control operativo en lápiz y papel de un emprendimiento
+          real. Tras validar el flujo con una primera versión monolítica en un solo archivo HTML y
+          Firebase (v1), se reconstruyó como una aplicación web modular en producción (v2) orientada
+          a velocidad en mostrador, trazabilidad financiera y uso diario desde el teléfono.
+        </p>
+        <ul class="case-meta" aria-label="Resumen técnico del proyecto">
+          <li><span class="mono">Evolución:</span> Papel → v1 → v2 modular</li>
+          <li><span class="mono">Base de datos:</span> 12 tablas + RLS</li>
+          <li><span class="mono">Seguridad:</span> 21 hallazgos cerrados</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="https://github.com/Crow4to/Yogurvo" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            Ver repositorio en GitHub
+          </a>
+          <a href="../index.html#proyectos" class="btn btn-secondary">Volver al portafolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="recorrido" class="projects" aria-labelledby="recorrido-titulo">
+      <div class="container">
+        <h2 id="recorrido-titulo">Recorrido del producto</h2>
+        <div class="case-gallery">
+          <figure class="case-figure">
+            <img src="../assets/img/yogurvo/01-venta-rapida.webp" width="898" height="678"
+              decoding="async"
+              alt="Pantalla de venta rápida de Yogurvo con selección ágil de productos y total calculado" />
+            <figcaption>
+              <strong>Venta rápida:</strong> reduce el tiempo de registro en mostrador calculando
+              totales al instante y evitando errores manuales de suma o cambio.
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/img/yogurvo/02-armador-compra.webp" width="1047" height="690"
+              decoding="async" loading="lazy"
+              alt="Módulo armador de compra en Yogurvo para registrar reposición de inventario y costos" />
+            <figcaption>
+              <strong>Armador de compra:</strong> ordena la reposición de insumos y lotes en una
+              sola vista para controlar costos y entradas sin perder el historial.
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/img/yogurvo/03-inventario.webp" width="1362" height="689"
+              decoding="async" loading="lazy"
+              alt="Panel de inventario de Yogurvo con existencias actualizadas y estados de stock" />
+            <figcaption>
+              <strong>Inventario:</strong> centraliza existencias en tiempo real para detectar
+              productos por agotarse antes de afectar la operación diaria.
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/img/yogurvo/04-reportes-cierre.webp" width="1366" height="691"
+              decoding="async" loading="lazy"
+              alt="Vista de reportes y cierre de caja en Yogurvo con resumen financiero del periodo" />
+            <figcaption>
+              <strong>Reportes y cierre:</strong> reemplaza el cuadre manual al final del día
+              mostrando ventas, ingresos, retiros y resultados listos para revisar.
+            </figcaption>
+          </figure>
+          <figure class="case-figure">
+            <img src="../assets/img/yogurvo/05-gestion-tasa.webp" width="1366" height="685"
+              decoding="async" loading="lazy"
+              alt="Pantalla de gestión de tasa cambiaria BCV en Yogurvo para conversión monetaria" />
+            <figcaption>
+              <strong>Gestión de tasa:</strong> permite actualizar la tasa BCV desde un único punto
+              y reflejar referencias consistentes en toda la operación.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitectura" class="projects" aria-labelledby="arquitectura-titulo">
+      <div class="container">
+        <h2 id="arquitectura-titulo">Arquitectura, seguridad y UX aplicada</h2>
+        <div class="case-grid">
+          <article class="project-card">
+            <h3>Stack y base de datos</h3>
+            <ul class="case-list">
+              <li>React 19, TypeScript estricto, Tailwind CSS v4, Vite, Zod, <span class="mono">anime.js</span> v4 y PWA.</li>
+              <li>Supabase PostgreSQL con 12 tablas, RLS por usuario y migraciones SQL versionadas.</li>
+              <li>Arquitectura modular que sustituye la v1 monolítica de un solo HTML y Firebase.</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <h3>Integridad y seguridad</h3>
+            <ul class="case-list">
+              <li>Mutaciones financieras y de inventario 100% vía RPCs <span class="mono">SECURITY DEFINER</span>: ventas, abonos FIFO, compras, anulaciones auditadas sin <span class="mono">DELETE</span>, retiros y respaldos.</li>
+              <li>21 hallazgos de seguridad cerrados: PKCE, CSP estricta, bloqueo de modo demo en producción y sanitización Excel/JSON.</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <h3>Contexto venezolano y UX</h3>
+            <ul class="case-list">
+              <li>Zona horaria <span class="mono">America/Caracas</span>, formato <span class="mono">es-VE</span> y soporte de tasa BCV.</li>
+              <li>Temas visuales Verde Bosque y Claro Salvia pensados para lectura cómoda en distintas condiciones de luz.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aprendizajes" class="projects" aria-labelledby="aprendizajes-titulo">
+      <div class="container">
+        <h2 id="aprendizajes-titulo">Aprendizajes reales en producción</h2>
+        <article class="project-card">
+          <ul class="case-list">
+            <li><strong>Abonos FIFO en SQL:</strong> el QA en vivo detectó un caso borde al aplicar abonos parciales; se corrigió la lógica transaccional en SQL para garantizar saldos exactos.</li>
+            <li><strong>Modales en móvil:</strong> se ajustaron capas (<span class="mono">z-index</span>) y portales de renderizado para evitar recortes y conflictos de scroll en pantallas pequeñas.</li>
+            <li><strong>Cierre de sesión claro:</strong> se simplificó el flujo de salida en viewport móvil para hacerlo inmediato, visible y sin pasos ambiguos.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact" aria-labelledby="contacto-titulo">
+      <div class="container">
+        <h2 id="contacto-titulo">Contacto</h2>
+        <p class="contact-copy">
+          Si tienes un proyecto o necesitas una solución web práctica, escríbeme directamente.
+        </p>
+        <div class="contact-actions">
+          <a href="https://wa.me/584125553491" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            Contactar por WhatsApp
+          </a>
+          <div class="email-group">
+            <a href="mailto:Crow4to.dev@gmail.com" class="contact-link" target="_blank"
+              rel="noopener noreferrer">Crow4to.dev@gmail.com</a>
+            <button type="button" id="copy-email" class="btn btn-secondary">
+              Copiar correo
+            </button>
+          </div>
+          <a href="https://github.com/Crow4to" class="contact-link" target="_blank" rel="noopener noreferrer">
+            GitHub · Crow4to
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-signature">Desarrollado por <span class="mono">Crow4to</span></p>
+    </div>
+  </footer>
+</body>
+
+</html>
